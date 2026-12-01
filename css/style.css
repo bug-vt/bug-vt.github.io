@@ -74,6 +74,7 @@ img {
 
 .wrapper {
   max-width: 1150px;
+  min-width: 60vw;
   margin: auto;
   padding: 50px;
   display: block;
@@ -160,10 +161,12 @@ footer div {
 }
 
 iframe {
-  width: 100dvw;
-  max-width: 800px;
+  width: 100%; /* Fits inside its container */
+  margin-right: 40px;       /* Adds the right-side space */
   min-width: 0;
-  aspect-ratio: 16 / 9; /* Automatically calculates height based on width */
+  aspect-ratio: 16 / 9;
   height: auto;
   border: none;
+  display: block;
 }
+
