@@ -158,3 +158,11 @@ footer div {
   }
   */
 }
+
+iframe {
+  width: 100dvw;
+  max-width: 800px;
+  aspect-ratio: 16 / 9; /* Automatically calculates height based on width */
+  height: auto;
+  border: none;
+}
